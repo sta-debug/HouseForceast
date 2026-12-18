@@ -19,7 +19,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import OneHotEncoder
 
 # CSV по умолчанию лежит рядом с этим файлом (так же его использует app.py)
-DEFAULT_CSV = Path(__file__).resolve().parent / "lalafo_bishkek_kvartiry_1000_2015_2026.csv"
+DEFAULT_CSV = Path(__file__).resolve().parent / "lalafo_bishkek_kvartiry_3000_2015_2026.csv"
 OUT = Path("results")
 BASE_YEAR = 2026             # год, от которого считается прогноз рынка (середина года)
 CAT_FEATURES = ["series", "finish", "location", "rooms", "floor_type"]

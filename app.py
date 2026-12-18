@@ -28,7 +28,6 @@ from bishkek_price_forecast import (
 
 st.set_page_config(
     page_title="Прогноз цен на квартиры в Бишкеке",
-    page_icon="🏠",
     layout="wide",
     initial_sidebar_state="collapsed",
 )
@@ -86,7 +85,7 @@ div[data-testid="stMetric"] {
 </style>
 """, unsafe_allow_html=True)
 
-st.markdown("## 🏠 Прогноз роста цен на квартиры в Бишкеке")
+st.markdown("## Прогноз роста цен на квартиры в Бишкеке")
 st.markdown(
     f"<div class='muted'>Модель обучена на {len(df)} объявлениях за {year_from}–{year_to} годы "
     f"(файл {Path(DEFAULT_CSV).name})</div>",
